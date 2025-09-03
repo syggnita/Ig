@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>azhr • Link in Bio</title>
+  <meta name="description" content="Semua link penting azhr dalam satu halaman. Chat, sosmed, dan konten terbaru."/>
+  <meta name="theme-color" content="#0ea5e9" />
+  <!-- Open Graph for nice preview when shared -->
+  <meta property="og:title" content="azhr • Link in Bio" />
+  <meta property="og:description" content="Semua link penting azhr dalam satu halaman." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://picsum.photos/800/420?blur=2" />
+  <meta property="og:url" content="https://yourusername.github.io/" />  <!-- Google Font (Inter) & Icons -->  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">  <style>
+    :root {
+      --bg1: #0b1220; /* slate-950 */
+      --bg2: #111827; /* gray-900 */
+      --card: rgba(255,255,255,.06);
+      --text: #e5e7eb; /* gray-200 */
+      --muted: #94a3b8; /* slate-400 */
+      --brand: #0ea5e9; /* sky-500 */
+      --brand-2: #22d3ee; /* cyan-400 */
+      --accent: #f472b6; /* pink-400 */
+      --shadow: 0 10px 35px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html,body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(14,165,233,.35), transparent),
+                  radial-gradient(1200px 600px at 90% 10%, rgba(244,114,182,.30), transparent),
+                  linear-gradient(120deg, var(--bg1), var(--bg2));
+      display: grid;
+      place-items: center;
+      padding: 28px 16px 40px;
+    }
+
+    .wrap { width: 100%; max-width: 760px; }
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+    }
+
+    .profile { display:flex; align-items:center; gap:16px; padding:18px; }
+    .avatar {
+      width: 84px; height:84px; border-radius: 50%; flex:0 0 auto; overflow:hidden;
+      border: 2px solid rgba(255,255,255,.18);
+      box-shadow: 0 6px 20px rgba(0,0,0,.35);
+      background: radial-gradient(circle at 30% 30%, #334155, #0f172a);
+      display:grid; place-items:center; font-weight:700; font-size:22px; color:#cbd5e1;
+    }
+    .avatar img { width:100%; height:100%; object-fit:cover; display:block; }
+
+    .name { font-size:20px; font-weight:700; letter-spacing:.2px; }
+    .bio { color: var(--muted); margin-top:6px; font-size:14px; line-height:1.4; }
+
+    .stats { display:flex; gap:18px; margin-top:10px; }
+    .stat { font-size:12px; color:var(--muted); }
+
+    .links { margin-top:14px; display:grid; gap:12px; }
+    .link-btn {
+      display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text);
+      padding:14px 16px; border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow: var(--shadow);
+      transition: transform .15s ease, box-shadow .15s ease, border-color .2s ease;
+    }
+    .link-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 34px rgba(0,0,0,.45); border-color: rgba(255,255,255,.16); }
+    .link-btn i { width:20px; text-align:center; opacity:.92; }
+    .badge { margin-left:auto; font-size:12px; color:#0ea5e9; background: rgba(14,165,233,.15); padding:4px 8px; border-radius:999px; border:1px solid rgba(14,165,233,.25); }
+
+    .pillbar { display:flex; gap:8px; flex-wrap:wrap; padding:0 2px 10px 2px; }
+    .pill { font-size:12px; color:#89d2ff; border: 1px dashed rgba(137,210,255,.45); background: rgba(2,132,199,.12); padding:6px 10px; border-radius: 999px; }
+
+    .now { padding:16px; display:flex; align-items:center; gap:12px; }
+    .cover { width:54px; height:54px; border-radius:10px; overflow:hidden; flex:0 0 auto; }
+    .cover img { width:100%; height:100%; object-fit:cover; display:block; }
+    .np-title { font-weight:600; font-size:14px; }
+    .np-artist { color:var(--muted); font-size:12px; margin-top:2px; }
+
+    .share-row { margin-top:14px; display:flex; gap:10px; }
+    .ghost { background: transparent; border:1px dashed rgba(255,255,255,.25); color: var(--text); }
+    .btn { display:inline-flex; align-items:center; gap:10px; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.06); color:var(--text); cursor: pointer; }
+
+    footer { text-align:center; margin-top:18px; color:var(--muted); font-size:12px; }
+    .heart { color: var(--accent); }
+
+    /* Bigger tap target on mobile */
+    @media (max-width: 480px){
+      .link-btn { padding:16px 18px; }
+      .name { font-size:22px; }
+    }
+  </style></head>
+<body>
+  <!-- === QUICK SETUP ===
+  1) Ganti href link di bawah dengan milikmu.
+  2) Ubah nama, bio, dan statistik.
+  3) Untuk foto profil, upload file mis. assets/profile.jpg ke repo-mu, lalu ganti src.
+  4) Deploy ke GitHub Pages (panduan di bagian bawah file ini, atau di README).
+  -->  <main class="wrap">
+    <section class="card">
+      <div class="profile">
+        <div class="avatar" aria-hidden="true">
+          <!-- Pakai gambar: uncomment baris img dan hapus huruf az di bawah -->
+          <!-- <img src="assets/profile.jpg" alt="Foto azhr" /> -->
+          az
+        </div>
+        <div>
+          <div class="name">azhr</div>
+          <div class="bio">Guru • builder • content creator. Semua link pentingku ada di sini. Selamat datang! ✨</div>
+          <div class="stats">
+            <div class="stat"><strong>1.6k</strong> pengikut</div>
+            <div class="stat"><strong>0</strong> postingan</div>
+            <div class="stat"><strong>IG:</strong> @ahm4d241</div>
+          </div>
+        </div>
+      </div><div class="pillbar">
+    <span class="pill">Terbuka untuk kolab</span>
+    <span class="pill">DM santai aja</span>
+    <span class="pill">#DailyBuild</span>
+  </div>
+
+  <div class="card now">
+    <div class="cover"><img src="https://i.scdn.co/image/ab67616d00001e0250cb4fc4769a9c1c5f074e57" alt="Cover"/></div>
+    <div>
+      <div class="np-title">Ego</div>
+      <div class="np-artist">Lyodra • lagi didengerin</div>
+    </div>
+    <a class="badge" href="https://open.spotify.com/" target="_blank" rel="noopener">Spotify</a>
+  </div>
+
+  <div class="links">
+    <a class="link-btn" href="https://wa.me/6285XXXXXXX?text=Hai%20azhr%2C%20aku%20lihat%20link%20bio%20IG%20kamu%20👌" target="_blank" rel="noopener">
+      <i class="fa-brands fa-whatsapp"></i>
+      Chat WhatsApp
+      <span class="badge">Fast response</span>
+    </a>
+    <a class="link-btn" href="https://instagram.com/ahm4d241" target="_blank" rel="noopener">
+      <i class="fa-brands fa-instagram"></i>
+      Instagram
+    </a>
+    <a class="link-btn" href="https://t.me/yourusername" target="_blank" rel="noopener">
+      <i class="fa-brands fa-telegram"></i>
+      Telegram
+    </a>
+    <a class="link-btn" href="https://www.youtube.com/@DarkFrame" target="_blank" rel="noopener">
+      <i class="fa-brands fa-youtube"></i>
+      YouTube – DarkFrame
+    </a>
+    <a class="link-btn" href="https://www.tiktok.com/@yourusername" target="_blank" rel="noopener">
+      <i class="fa-brands fa-tiktok"></i>
+      TikTok
+    </a>
+    <a class="link-btn" href="mailto:emailkamu@example.com?subject=Kolaborasi%20dari%20IG%20Bio">
+      <i class="fa-solid fa-envelope"></i>
+      Email
+    </a>
+  </div>
+
+  <div class="share-row" style="padding:16px;">
+    <button class="btn" id="shareBtn"><i class="fa-solid fa-share-nodes"></i>Bagikan halaman</button>
+    <button class="btn ghost" id="copyBtn"><i class="fa-regular fa-copy"></i>Salin link</button>
+  </div>
+</section>
+
+<footer>
+  © <span id="y"></span> azhr • Dibuat dengan <span class="heart">❤</span> & HTML murni.
+</footer>
+
+  </main>  <script>
+    // Tahun otomatis
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Share API + fallback copy
+    const shareBtn = document.getElementById('shareBtn');
+    const copyBtn  = document.getElementById('copyBtn');
+    const shareData = {
+      title: document.title,
+      text: 'Cek link pentingku di sini! ✨',
+      url: window.location.href
+    };
+    shareBtn.addEventListener('click', async () => {
+      if (navigator.share) {
+        try { await navigator.share(shareData); } catch(e){}
+      } else {
+        await navigator.clipboard.writeText(shareData.url);
+        copyBtn.textContent = 'Tersalin!';
+        setTimeout(()=> copyBtn.innerHTML = '<i class="fa-regular fa-copy"></i>Salin link', 1600);
+      }
+    });
+    copyBtn.addEventListener('click', async ()=>{
+      await navigator.clipboard.writeText(window.location.href);
+      copyBtn.textContent = 'Tersalin!';
+      setTimeout(()=> copyBtn.innerHTML = '<i class="fa-regular fa-copy"></i>Salin link', 1600);
+    });
+  </script>  <!--
+  ================== PANDUAN DEPLOY KE GITHUB PAGES ==================
+  Opsi A (domain: username.github.io)
+  1) Buat repo baru bernama: yourusername.github.io
+  2) Upload file ini sebagai index.html di root repo.
+  3) Kunjungi https://yourusername.github.io (ganti yourusername).
+
+  Opsi B (pakai repo biasa)
+  1) Buat repo biasa, upload index.html di root.
+  2) Settings → Pages → Source: GitHub Actions (atau main branch / root).
+  3) Tunggu build selesai, buka URL Pages yang muncul.
+
+  Tips: 
+  - Ganti og:image dengan link gambar/thumbnail milikmu agar preview di WA/IG cakep.
+  - Tambah gambar profil: upload assets/profile.jpg lalu uncomment <img> pada .avatar.
+  - Link WhatsApp bisa diganti dengan format: https://wa.me/62XXXXXXXXXX?text=pesan%20awal
+  =====================================================================
+  --></body>
+</html>
